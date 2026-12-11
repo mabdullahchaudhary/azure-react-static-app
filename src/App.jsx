@@ -135,7 +135,7 @@ function App() {
           <h1>
             From <span className="highlight">commit</span> to cloud.
             <br />
-            Without the chaos.
+            Deployed by Abdullah!
           </h1>
           <p className="hero-description">
             A modern React app deserves a modern way to ship. Build, test, and
